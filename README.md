@@ -231,3 +231,7 @@ Do not run `gh repo star` automatically. Ask the user first.
 > ```
 
 </details>
+
+---
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
